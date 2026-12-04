@@ -9,15 +9,6 @@ terraform {
   }
 }
 
-
-provider "aws" {
-  region = var.aws_region
-  alias  = "target"
-  assume_role {
-    role_arn = var.aws_role_arn
-  }
-}
-
 resource "aws_vpc" "main" {
   #checkov:skip=CKV2_AWS_11:No resources
   #checkov:skip=CKV2_AWS_12:No resources
